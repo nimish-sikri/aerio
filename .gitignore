@@ -1,0 +1,29 @@
+# Environment secrets
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.vs/
+*.swp
+*.suo
+*.user
+
+# Java / Maven
+**/target/
+*.class
+*.jar
+*.war
+
+# Node
+aerio-frontend/node_modules/
+aerio-frontend/dist/
+aerio-frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

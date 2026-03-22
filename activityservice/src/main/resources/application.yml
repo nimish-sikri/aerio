@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: activity-service
+  config:
+    import: optional:configserver:http://localhost:8888
+
+logging:
+  level:
+    org.springframework.web.reactive.function.client: DEBUG
+    org.springframework.cloud.loadbalancer: DEBUG

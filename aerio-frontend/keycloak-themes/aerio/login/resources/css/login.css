@@ -1,0 +1,400 @@
+/* ================= RESET KEYCLOAK DEFAULT LAYOUT ================= */
+.login-pf-page,
+.card-pf,
+.login-pf body {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* remove white wrapper spacing */
+.login-pf-page {
+  padding: 0 !important;
+}
+
+/* ================= GLOBAL BACKGROUND ================= */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+
+  background:
+    radial-gradient(circle at 50% 0%, rgba(96,165,250,0.25), transparent 45%),
+    radial-gradient(circle at 20% 90%, rgba(139,92,246,0.18), transparent 40%),
+    #020617;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* hide default header text */
+#kc-header-wrapper {
+  display: none !important;
+}
+
+/* ================= CENTER WRAPPER ================= */
+#kc-content-wrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= GLASS LOGIN CARD ================= */
+#kc-form-login {
+  width: 100%;
+  max-width: 420px;
+
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+
+  border-radius: 24px;
+  padding: 42px 34px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 50px 140px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ================= AERIO BRAND ================= */
+#kc-form-login::before {
+  content: "AERIO";
+  display: block;
+  text-align: center;
+
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #60a5fa;
+
+  margin-bottom: 8px;
+}
+
+#kc-form-login::after {
+  content: "SignIn to your existing account";
+  display: block;
+  text-align: center;
+
+  font-size: 13px;
+  color: #94a3b8;
+
+  margin-bottom: 28px;
+}
+/* ================= MOVE REGISTER LINK INSIDE CARD ================= */
+
+/* Make form a positioning container */
+#kc-form-login {
+  position: relative;
+  padding-bottom: 70px; /* create space for register text */
+}
+
+/* Move registration section inside the card */
+#kc-registration {
+  position: absolute;
+  bottom: 18px;
+  left: 0;
+  width: 100%;
+
+  text-align: center;
+  font-size: 13px;
+}
+
+/* style text */
+#kc-registration span {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* style register link */
+#kc-registration a {
+  color: #60a5fa;
+  font-weight: 600;
+  margin-left: 6px;
+  text-decoration: none;
+}
+
+#kc-registration a:hover {
+  text-decoration: underline;
+}
+
+/* ================= LABELS ================= */
+label {
+  color: #cbd5e1 !important;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+/* ================= INPUTS ================= */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  margin-bottom: 16px;
+
+  background: rgba(2, 6, 23, 0.65) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 14px;
+
+  color: #e5e7eb !important;
+  padding: 13px 15px;
+  font-size: 14px;
+
+  transition: all 0.2s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+input:focus {
+  outline: none;
+  border-color: #60a5fa !important;
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.25);
+  background: rgba(2, 6, 23, 0.9) !important;
+}
+
+/* ================= PASSWORD INPUT GROUP FIX ================= */
+
+/* container */
+.pf-c-input-group {
+  display: flex !important;
+  align-items: stretch;
+  background: transparent !important;
+  border: none !important;
+}
+
+/* password input */
+.pf-c-input-group .pf-c-form-control {
+  background: rgba(2, 6, 23, 0.65) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-right: none !important;
+  color: #e5e7eb !important;
+
+  border-radius: 14px 0 0 14px !important;
+  height: 46px;
+}
+
+/* eye wrapper */
+.pf-c-input-group__item {
+  display: flex;
+  align-items: center;
+
+  background: rgba(2, 6, 23, 0.65) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: none !important;
+
+  border-radius: 0 14px 14px 0 !important;
+  padding: 0 14px;
+}
+
+/* eye button */
+.pf-c-button.pf-m-control {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #94a3b8 !important;
+}
+
+/* hover */
+.pf-c-button.pf-m-control:hover {
+  color: #60a5fa !important;
+}
+
+/* focus cleanup */
+.pf-c-button.pf-m-control:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* ================= ERROR MESSAGE ================= */
+.kc-feedback-text {
+  color: #f87171 !important;
+  font-size: 12px;
+  margin: 6px 0 12px;
+  display: block;
+}
+
+/* subtle error glow on input */
+input:invalid,
+input[aria-invalid="true"] {
+  border-color: rgba(248, 113, 113, 0.6) !important;
+  box-shadow: 0 0 0 1px rgba(248, 113, 113, 0.35);
+}
+/* ================= REMOVE PASSWORD EYE ICON COMPLETELY ================= */
+
+/* ================= FORCE REMOVE PASSWORD EYE (ALL VARIANTS) ================= */
+
+/* 1️⃣ Hide the entire eye container */
+.pf-c-input-group__item,
+.pf-c-input-group__item.pf-m-fill,
+.pf-c-input-group__item.pf-m-plain {
+  display: none !important;
+}
+
+/* 2️⃣ Hide the actual eye button if still rendered */
+button[aria-label*="Show"],
+button[aria-label*="Hide"],
+button[aria-label*="password"],
+.pf-c-button.pf-m-control {
+  display: none !important;
+}
+
+/* 3️⃣ Make password input full-width & clean */
+.pf-c-input-group {
+  display: block !important;
+}
+
+.pf-c-input-group .pf-c-form-control {
+  width: 100% !important;
+  border-radius: 14px !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+
+/* ================= SIGN IN BUTTON ================= */
+input[type="submit"] {
+  width: 100%;
+  margin-top: 10px;
+  height: 50px;
+
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border: none;
+  border-radius: 16px;
+
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.35);
+  transition: all 0.25s ease;
+}
+
+input[type="submit"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+  box-shadow: 0 16px 42px rgba(139, 92, 246, 0.45);
+}
+
+input[type="submit"]:active {
+  transform: translateY(0);
+}
+
+/* ================= FOOTER TEXT ================= */
+#kc-info {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+
+
+/* ================= REGISTER PAGE — SINGLE GLASS CARD ================= */
+/* Add AERIO title above register form */
+#kc-register-form::before {
+  content: "AERIO";
+  display: block;
+  text-align: center;
+
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 8px;
+  color: #60a5fa;
+
+  margin-bottom: 8px;
+}
+/* Subtitle under AERIO */
+#kc-register-form::after {
+  content: "Create your account to get started.";
+  display: block;
+  text-align: center;
+
+  font-size: 13px;
+  color: #94a3b8;
+
+  margin-bottom: 28px;
+}
+/* Center the whole register layout */
+#kc-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Create ONE glass card around entire register form */
+#kc-register-form {
+  width: 100%;
+  max-width: 480px;
+
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+
+  border-radius: 24px;
+  padding: 42px 36px;
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 50px 140px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* ================= REGISTER TITLE ================= */
+
+/* Hide page title completely */
+#kc-page-title {
+  display: none !important;
+}
+
+
+/* ================= INPUT SPACING FIX ================= */
+
+#kc-register-form .form-group {
+  margin-bottom: 18px;
+}
+
+/* ================= BACK TO LOGIN LINK ================= */
+
+#kc-registration-container {
+  margin-top: 10px;
+  text-align: center;
+}
+
+#kc-registration-container a {
+  color: #60a5fa;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+#kc-registration-container a:hover {
+  text-decoration: underline;
+}
+
+/* ================= REGISTER BUTTON ================= */
+
+input[type="submit"][name="register"] {
+  width: 100%;
+  margin-top: 16px;
+  height: 50px;
+
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  border: none;
+  border-radius: 16px;
+
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.35);
+  transition: all 0.25s ease;
+}
+
+input[type="submit"][name="register"]:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+  box-shadow: 0 16px 42px rgba(139, 92, 246, 0.45);
+}
