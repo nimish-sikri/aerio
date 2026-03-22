@@ -2,6 +2,11 @@
 
 A production-grade microservices fitness tracking application with AI-powered recommendations using Google Gemini. Track workouts, get personalized insights, and monitor your progress — all in a modern, responsive UI.
 
+## Demo
+
+<video src="aerio-frontend/src/assets/aerio-demo.mp4" controls width="100%"></video>
+
+> If the video doesn't render, [click here to download and watch](aerio-frontend/src/assets/aerio-demo.mp4)
 
 ---
 
