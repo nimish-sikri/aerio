@@ -4,9 +4,8 @@ A production-grade microservices fitness tracking application with AI-powered re
 
 ## Demo
 
-<video src="aerio-frontend/src/assets/aerio-demo.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/bd880c95-f728-4c04-813a-07d296fe3c93
 
-> If the video doesn't render, [click here to download and watch](aerio-frontend/src/assets/aerio-demo.mp4)
 
 ---
 
